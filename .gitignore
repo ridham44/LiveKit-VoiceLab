@@ -9,6 +9,8 @@ build/
 *.tsbuildinfo
 
 # Env files — never commit real secrets. Only *.env.example files are tracked.
+.env
+.env.*
 !.env.example
 !*/.env.example
 
@@ -21,6 +23,7 @@ npm-debug.log*
 
 # OS / editor
 .DS_Store
+.vscode/*
 !.vscode/extensions.json
 
 # Vite
@@ -30,4 +33,3 @@ client/.vite/
 # Local scratch
 *.tar.gz
 *.tgz
-config.bat
